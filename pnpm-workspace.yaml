@@ -20,3 +20,5 @@ overrides:
   nanoid@<3.3.18: ^6.0.0
   postcss@<8.5.10: ">=8.5.10"
   source-map-js@<1.2.2: 1.3.0
+patchedDependencies:
+  htmlhint@1.9.2: patches/htmlhint@1.9.2.patch
