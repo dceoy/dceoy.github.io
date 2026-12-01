@@ -1,0 +1,27 @@
+diff --git a/dist/cli/htmlhint.js b/dist/cli/htmlhint.js
+index 1b11f540d9ca42ccf12106be9abb30b76fc297cb..7a0b15f34596497613aeab1a0ebcb27a49853071 100644
+--- a/dist/cli/htmlhint.js
++++ b/dist/cli/htmlhint.js
+@@ -6,6 +6,7 @@ const chalk = require("chalk");
+ const commander_1 = require("commander");
+ const fs_1 = require("fs");
+ const glob_1 = require("glob");
++const { Readable } = require("stream");
+ const parse_glob_1 = require("./parse-glob");
+ const path_1 = require("path");
+ const stripJsonComments = require("strip-json-comments");
+@@ -321,12 +322,12 @@ function walkPath(globInfo, callback, onFinish) {
+             arrIgnores.push(pattern);
+         });
+     }
+-    const walk = (0, glob_1.globStream)(pattern, {
++    const walk = Readable.from((0, glob_1.globIterate)(pattern, {
+         cwd: base,
+         dot: false,
+         ignore: arrIgnores,
+         nodir: true,
+-    });
++    }));
+     walk.on('data', (file) => {
+         base = base.replace(/^.\//, '');
+         if (path_1.sep !== '/') {
