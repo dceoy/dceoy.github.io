@@ -13,7 +13,7 @@ overrides:
   brace-expansion@>=5.0.0 <5.0.6: '>=5.0.6'
   flatted@<3.4.0: '>=3.4.0'
   htmlhint>glob: ^15.0.0
-  katex@<0.18.2: 0.19.2
+  katex@<0.18.2: 0.19.3
   js-yaml@<=4.1.1: ^5.0.0
   js-yaml@>=4.0.0 <4.3.1: ^5.0.0
   js-yaml@>=5.0.0 <=5.2.1: ^5.2.2
@@ -593,10 +593,6 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  ignore@7.0.14:
-    resolution: {integrity: sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==}
-    engines: {node: '>= 4'}
-
   ignore@7.0.18:
     resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
@@ -646,8 +642,8 @@ packages:
     resolution: {integrity: sha512-p/nXbhSEcu3pZRdkW1OfJhpsVtW1gd4Wa1fnQc9YLiTfAjn0312eMKimbdIQzuZl9aa9xUGaRlP9T/CJE/ditQ==}
     engines: {node: '>=0.10.0'}
 
-  katex@0.19.2:
-    resolution: {integrity: sha512-4r4PIvWU9ocypqm5oshBhZlpaXLcZe0Xij7w8bdryFC0XPpa2iBt6RrojtnrcpeWMQeMKTjscLRzsMnj6LMl3g==}
+  katex@0.19.3:
+    resolution: {integrity: sha512-4iKRB0YN9h4gtFxOWZWS/Xhsn3+H7ltGNOcba6xU+TJVpqPmW3F8ExZtfJHiAZsbXUonadt9JNXRxxf6cvExzA==}
     hasBin: true
 
   linkify-it@6.1.0:
@@ -1404,7 +1400,7 @@ snapshots:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
       fast-glob: 3.3.3
-      ignore: 7.0.14
+      ignore: 7.0.18
       is-path-inside: 4.0.0
       micromatch: 4.0.8
       slash: 5.1.0
@@ -1424,8 +1420,6 @@ snapshots:
       node-sarif-builder: 3.2.0
       strip-json-comments: 3.1.1
       xml: 1.0.1
-
-  ignore@7.0.14: {}
 
   ignore@7.0.18: {}
 
@@ -1466,7 +1460,7 @@ snapshots:
 
   jsonpointer@5.0.1: {}
 
-  katex@0.19.2:
+  katex@0.19.3:
     dependencies:
       commander: 15.1.0
 
@@ -1582,7 +1576,7 @@ snapshots:
     dependencies:
       '@types/katex': 0.16.8
       devlop: 1.1.0
-      katex: 0.19.2
+      katex: 0.19.3
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
