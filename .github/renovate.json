@@ -3,7 +3,8 @@
   "extends": ["config:recommended"],
   "platformAutomerge": false,
   "ignoreTests": false,
-  "minimumReleaseAge": "1 day",
+  "minimumReleaseAge": "7 days",
+  "docker-compose": { "enabled": false },
   "lockFileMaintenance": { "enabled": true },
   "packageRules": [
     {
